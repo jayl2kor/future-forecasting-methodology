@@ -33,3 +33,9 @@ Thumbs.db
 
 # OMC (local agent state)
 .omc/
+
+# Large intermediate report artifacts
+outputs/*.html
+outputs/AI_고용영향_연구보고서.pdf
+outputs/AI_고용영향_연구보고서_6년분석.pdf
+outputs/kobert_*.txt
