@@ -1,0 +1,35 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Data (large files - keep .gitkeep only)
+data/raw/**/*.xlsx
+data/raw/**/*.csv
+data/raw/**/*.json
+data/processed/**/*.csv
+data/processed/**/*.json
+!**/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OMC (local agent state)
+.omc/
